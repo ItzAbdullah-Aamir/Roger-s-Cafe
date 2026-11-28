@@ -44,6 +44,13 @@ https://github.com/user-attachments/assets/457f4820-c711-4900-bf82-d94c84923bc5
   - U can download or clone my repository `git clone https://github.com/ItzAbdullah-Aamir/Roger-s-Cafe`
   - Open the project folder in a terminal or VS Code and run (python Rogers_cafe.py) to start
     taking orders
+
+## What I learnt:
+I practiced my python knowledge in this project but I also learned various things like:
+- Dictionaries and nested dictionaries
+- File handling basics and my first project where I used file handling
+- I also learned how to organize the project into smaller parts and solve problem independently
+- How to publish a project using Git and Github
   
 
 
