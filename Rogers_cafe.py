@@ -54,5 +54,5 @@ def cafe():
        file.write(f"{details['qty']}x {item}: Rs.{details['price']}\n")
       file.write(f"Final Total: Rs.{final_total}\n")
       file.write("-------------------------\n")
-
+      
 cafe()

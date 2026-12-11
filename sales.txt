@@ -1,0 +1,6 @@
+1x Coffee: Rs.250
+1x Tea: Rs.100
+1x Chocolate Cake: Rs.1500
+2x Croissant: Rs.500
+Final Total: Rs.1175.0
+-------------------------
