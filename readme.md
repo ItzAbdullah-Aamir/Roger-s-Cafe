@@ -30,20 +30,22 @@ https://github.com/user-attachments/assets/457f4820-c711-4900-bf82-d94c84923bc5
 2. **Add your changes or new features** for example (Adding new menu items, new promo codes, tax calculation, or input error handling)
 3. **Open a Pull Request** so I can review and merge ur updates
 
-## How it can be deployed:
+## How to run:
 
-### 1. RUN ONLINE IN YOUR BROWSER: 
-  IF U WANT TO RUN THE CODE YOURSELF YOU CAN CLICK THE LINK BELOW(i also provided it in demo link with my project in phantom):
+### 1.DOWNLOAD AND RUN(Windows):
+1.Go to `https://github.com/ItzAbdullah-Aamir/Roger-s-Cafe/releases` page.
+2.Download rogers_cafe.exe
+3.Open the downloaded file to launch the application.
+4.Follow the instruction displayed in the terminal.
 
-  https://colab.research.google.com/drive/1Q6Ck539r_zWeMbsq8mM6I7UlRlMTR86a?usp=sharing
-
-  U CAN RUN IT BY CLICKING ON THE PLAY BUTTON AND ALSO CUSTOMIZE IT IF U WANT TO.
 
 ### 2. RUN LOCALLY ON YOUR COMPUTER:
   - For this python-3 should be installed on ur platform
   - U can download or clone my repository `git clone https://github.com/ItzAbdullah-Aamir/Roger-s-Cafe`
-  - Open the project folder in a terminal or VS Code and run (python Rogers_cafe.py) to start
-    taking orders
+  - Open the project folder in VS code or in terminal
+  -Run the program:
+    python Rogers_cafe.py
+  -Follow the menu to start placeing orders
 
 ## What I learnt:
 I practiced my python knowledge in this project but I also learned various things like:
